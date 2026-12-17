@@ -1,5 +1,5 @@
-# 小米 15 Ultra 上的 HakiOS 16.6.1（20G81
-）
+# 小米 15 Ultra 上的 HakiOS 16.6.1（20G81）
+
 这是在小米 15 Ultra（`xuanyuan`，Snapdragon 8 Elite / SM8750）上运行 iOS 16.6.1（`20G81`）用户态的移植记录。内核基于 HakiOS 的 XNU 8796.121.2，真机测试通过 `fastboot boot` 临时启动。
 
 ## 真机进度 · 2026-12-16
